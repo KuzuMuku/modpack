@@ -11,13 +11,17 @@
 	quests: [
 		{
 			dependencies: ["1E01000000000010"]
-			description: ["魂符可重复使用，用于收纳与释放已经契约的女仆。"]
+			description: [
+				"第一次进世界时，背包里就有一张魂符。找块头顶敞亮的平地，拿它右击地面，和旅伴打个招呼。"
+				"空魂符还能右击收起自己的女仆。过岩浆湖、跳浮岛之前，先把她收好吧。"
+			]
+			icon: "touhou_little_maid:smart_slab_init"
 			id: "6DF4B9B6E9F3D2CB"
 			optional: true
 			tasks: [{
 				id: "196386E7E889E58B"
-				item: "touhou_little_maid:smart_slab_init"
-				type: "item"
+				title: "用魂符放出女仆"
+				type: "checkmark"
 			}]
 			title: "随行魂符"
 			x: 0.0d
@@ -25,13 +29,17 @@
 		}
 		{
 			dependencies: ["1E01000000000010"]
-			description: ["准备一名女仆作为旅途中的伙伴。女仆可协助战斗、采集和家务。"]
+			description: [
+				"初始魂符放出的女仆已经和你签了契约。空手右击她，看看任务和背包，出门前给她选好工作。"
+				"想再请一位？翻翻随身的女仆手册，照图搭祭坛。新召来的女仆要用蛋糕缔结契约。"
+			]
+			icon: "touhou_little_maid:maid_spawn_egg"
 			id: "2B07000000000001"
 			optional: true
 			tasks: [{
 				id: "2B07000000000101"
-				item: "touhou_little_maid:maid_spawn_egg"
-				type: "item"
+				title: "打开自己的女仆界面"
+				type: "checkmark"
 			}]
 			title: "第一位旅伴"
 			x: 2.0d
@@ -39,7 +47,7 @@
 		}
 		{
 			dependencies: ["2B07000000000001"]
-			description: ["仆人铃可与一名女仆绑定；在合适的情况下可将她召回身边。"]
+			description: ["拿铃右击一名女仆，走远几步，再摇铃把她叫回来。要是她所在的区块已经卸载，就按提示的坐标去找她。"]
 			id: "2B07000000000002"
 			optional: true
 			tasks: [{
@@ -53,7 +61,7 @@
 		}
 		{
 			dependencies: ["2B07000000000001"]
-			description: ["为女仆装备小背包，增加她可以携带的物资。"]
+			description: ["把小背包装给女仆，打开她的物品栏，看看多出了几格。回程卷轴还是自己拿着，万一走散了呢？"]
 			id: "2B07000000000003"
 			optional: true
 			tasks: [{
@@ -67,7 +75,10 @@
 		}
 		{
 			dependencies: ["1E01000000000010"]
-			description: ["路碑可登记为传送目的地，为远行者保留一条安全的归途。"]
+			description: [
+				"在家门口放一座路碑，起个好认的名字。路上见到别的路碑，记得右击激活，以后就能在两地之间传送。"
+				"想完成这项任务，背包里得有一座路碑，光登记村里的那座还不够。"
+			]
 			id: "2A07000000000006"
 			optional: true
 			tasks: [{
@@ -81,7 +92,7 @@
 		}
 		{
 			dependencies: ["2A07000000000006"]
-			description: ["返程卷轴可消耗使用，将你送回已登记的路碑。"]
+			description: ["长按右键，等卷轴读完再松手。它会把你送回已激活的路碑，不能临时挑落点；想指定回家，就带能自选目的地的卷轴。"]
 			id: "2A07000000000007"
 			optional: true
 			tasks: [{
@@ -89,13 +100,13 @@
 				item: "waystones:return_scroll"
 				type: "item"
 			}]
-			title: "一卷归途"
+			title: "回程卷轴"
 			x: 4.0d
 			y: 3.5d
 		}
 		{
 			dependencies: ["2A07000000000006"]
-			description: ["传送卷轴可前往已登记的路碑。带上一卷，探索时便多一份选择。"]
+			description: ["想直接回仓库？长按右键打开列表，选一座已经激活的路碑。卷轴用完就没了，打算原路回来，走之前先在这头也留座碑。"]
 			id: "2A07000000000008"
 			optional: true
 			tasks: [{
@@ -103,7 +114,7 @@
 				item: "waystones:warp_scroll"
 				type: "item"
 			}]
-			title: "远行卷轴"
+			title: "自选目的地"
 			x: 4.0d
 			y: 5.5d
 		}

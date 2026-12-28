@@ -10,7 +10,10 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["先用烹饪锅和已解锁的维度食材做出真正的远征料理。异界料理线的重点不是收藏，而是把特殊食材变成稳定增益。"]
+			description: [
+				"先把中央厨房的烹饪指南拿到手。后面几道菜分散在暮色森林和天境，去哪儿就顺手尝哪一道。"
+				"在 EMI 里对成品按 R，留意配方上方的厨具和盛装用的碗或瓶子，别把所有东西都往锅里倒。"
+			]
 			id: "2C07000000000001"
 			optional: true
 			tasks: [{
@@ -18,13 +21,13 @@
 				item: "create_central_kitchen:cooking_guide"
 				type: "item"
 			}]
-			title: "异界食谱"
+			title: "厨房开张"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["654A8A0E9770844D"]
-			description: ["火炬莓果汁是暮色食材转化为补给品的第一步。先学会把维度特产做成便携饮品。"]
+			description: ["暮色森林的洞顶有会发光的藤蔓，沿着它找火炬浆果。留几颗做果汁，别一股脑儿全拿去做地图。"]
 			id: "2C07000000000002"
 			optional: true
 			tasks: [{
@@ -38,7 +41,7 @@
 		}
 		{
 			dependencies: ["493BF3DC21914799"]
-			description: ["击败九头蛇后，把它的素材真正变成料理。Boss 战利品不只该做武器，也可以成为远征强补给。"]
+			description: ["九头蛇倒下后，先捡起它掉的肉，忍住别当场吃完。把鼠标移到肉上按 U，看看夹进面包前还得备哪些配菜。"]
 			id: "2C07000000000003"
 			optional: true
 			tasks: [{
@@ -46,13 +49,13 @@
 				item: "twilightdelight:hydra_burger"
 				type: "item"
 			}]
-			title: "九头蛇大餐"
+			title: "九头蛇汉堡"
 			x: 4.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["4DE28097D8377425"]
-			description: ["天境花茶是典型的空岛轻量补给。它比重餐更适合高机动探索时随身携带。"]
+			description: ["在天境各采一朵紫花和白花，搭上浆果，用烹饪锅煮茶。喝下去能灭火，还会掉出经验球。"]
 			id: "2C07000000000004"
 			optional: true
 			tasks: [{
@@ -66,7 +69,10 @@
 		}
 		{
 			dependencies: ["4DE28097D8377425"]
-			description: ["鹌鹑炖菜更像一顿完整主餐。空岛料理不只是轻食，也能承担长时间远征的续航。"]
+			description: [
+				"这道菜要用深度天境（Deep Aether）的鹌鹑。把生鹌鹑肉、蓝莓、白花和天根树苗放进烹饪锅，记得备碗。"
+				"找不到鹌鹑时先在 EMI 里查查这道菜有没有配方，没配方就跳过。炖菜和金叶沙拉都不影响探索天境。"
+			]
 			id: "2C07000000000005"
 			optional: true
 			tasks: [{
@@ -83,7 +89,7 @@
 				"2C07000000000004"
 				"2C07000000000005"
 			]
-			description: ["黄金叶沙拉适合作为天境资源线的收束节点，说明你已经能把空岛食材稳定转成增益料理。"]
+			description: ["茶和炖菜都上桌了，还差一盘沙拉。找找金叶浆果、金草种子和金史维特球，开饭前记得留一份，受伤时吃能恢复生命。"]
 			id: "2C07000000000006"
 			optional: true
 			tasks: [{
@@ -91,13 +97,16 @@
 				item: "aetherdelight:goldenleaf_salad"
 				type: "item"
 			}]
-			title: "空岛盛宴"
+			title: "金叶沙拉"
 			x: 6.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["2C07000000000001"]
-			description: ["中央厨房的价值在于把料理自动化。先做出桶装番茄酱，理解搅拌、灌装和批量处理的思路。"]
+			description: [
+				"用烹饪锅煮出四碗番茄酱，和一只空桶合成就够了。"
+				"想多做几桶？用机械动力的搅拌器拌番茄，每两颗出 250 mB 酱，再用注液器装桶。"
+			]
 			id: "2C07000000000007"
 			optional: true
 			tasks: [{
@@ -105,7 +114,7 @@
 				item: "create_central_kitchen:tomato_sauce_bucket"
 				type: "item"
 			}]
-			title: "厨房自动化"
+			title: "一桶番茄酱"
 			x: 6.0d
 			y: -1.0d
 		}

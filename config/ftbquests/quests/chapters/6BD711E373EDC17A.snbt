@@ -24,10 +24,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"`原版入门套`。皮革套主要是过渡和附魔底子，真正战斗强度很一般。"
-				"除非你前期特别缺防具，或者急着做点基础附魔，不然它更多是临时穿。"
-			]
+			description: ["皮革不多就先缝靴子。穿着它能踩在细雪上，去雪山时比换双铁靴管用。余下的皮革留着做书。"]
 			id: "6B04000000000001"
 			optional: true
 			tasks: [
@@ -81,10 +78,7 @@
 			y: -1.0d
 		}
 		{
-			description: [
-				"`原版过渡套`。锁链套比皮革更像真正护甲，但获取通常比铁套更看运气。"
-				"它更像战利品套，不是推荐你专门去量产的主路线。"
-			]
+			description: ["工作台上摆一圈锁链也做不出锁链甲。看看盔甲匠的交易，或留意穿着它的僵尸和骷髅。"]
 			id: "6B04000000000002"
 			optional: true
 			tasks: [
@@ -138,10 +132,7 @@
 			y: -1.5d
 		}
 		{
-			description: [
-				"`原版标准套`。铁套是主世界最基础的正式护甲线，任何玩家都绕不过。"
-				"如果你还没进模组套，这一套就是早期下矿、跑地牢和找结构的底线。"
-			]
+			description: ["全套用 24 块铁锭。铁不够就先做胸甲和护腿，两件合计 15 块，头脚可以穿捡来的。"]
 			id: "6B04000000000003"
 			optional: true
 			tasks: [
@@ -195,10 +186,7 @@
 			y: -1.0d
 		}
 		{
-			description: [
-				"`原版特殊套`。金套防御不高，但在某些环境里能省很多麻烦。"
-				"如果只是拿来正常抗伤，它不如铁套和钻石套；更适合功能用途。"
-			]
+			description: ["去下界，穿一件金甲就能让普通猪灵消停，4 块金锭做双靴子最省。开箱、挖金照样惹它们生气，猪灵蛮兵更是不吃这套。"]
 			id: "6B04000000000004"
 			optional: true
 			tasks: [
@@ -252,10 +240,7 @@
 			y: -0.5d
 		}
 		{
-			description: [
-				"`原版中期套`。钻石套是很多模组套之前的默认中期护甲。"
-				"如果你的模组路线还没铺起来，先把钻套和附魔做稳，整包流程会舒服很多。"
-			]
+			description: ["拿到第一批钻石先留 5 颗给镐和附魔台。余下的再做护甲，日后还能在锻造台升级成下界合金甲。"]
 			id: "6B04000000000005"
 			optional: true
 			tasks: [
@@ -309,10 +294,7 @@
 			y: -1.0d
 		}
 		{
-			description: [
-				"`原版后期套`。下界合金套在很多整合包里只是过渡终装，不一定真毕业。"
-				"但如果你还没转向模组高阶护甲，它依然是非常扎实的一整套。"
-			]
+			description: ["在锻造台依次放入升级模板、钻石甲和下界合金锭。每件消耗一张模板，只找到一张时先用钻石和下界岩复制。"]
 			id: "6B04000000000006"
 			optional: true
 			tasks: [
@@ -367,10 +349,7 @@
 		}
 		{
 			dependencies: ["654A8A0E9770844D"]
-			description: [
-				"`Mekanism 早中期套`。青铜套比原版铁套更像稳定工业过渡装。"
-				"如果你先推了 Mekanism 的基础冶炼，这套会比单纯硬攒钻石更顺手。"
-			]
+			description: ["有铜也有锡？用冶金灌注机做青铜。全套合计 18 点护甲，比铁套多 3 点。"]
 			id: "6B04000000000007"
 			optional: true
 			tasks: [
@@ -425,10 +404,7 @@
 		}
 		{
 			dependencies: ["654A8A0E9770844D"]
-			description: [
-				"`Mekanism 早中期套`。钢套适合已经把工业线跑顺、想比青铜更稳一点的时候。"
-				"如果你主线推进偏工业而不是冒险，这套会很自然地接在前面。"
-			]
+			description: ["钢胸甲有 8 点护甲。钢不够的话，先留出做钢外壳的份，别让工厂等着你脱衣服。"]
 			id: "6B04000000000008"
 			optional: true
 			tasks: [
@@ -483,10 +459,7 @@
 		}
 		{
 			dependencies: ["654A8A0E9770844D"]
-			description: [
-				"`Mekanism 过渡套`。锇套是最经典的 Mekanism 护甲起点，比原版钻套更早接到工业路线。"
-				"如果你不想一直穿原版套，这套非常值得做整套。"
-			]
+			description: ["挖到粗锇就能烧锭做甲。头盔有 4 点护甲，胸甲有 8 点；钻石还没凑齐时，先用锇补这两个部位很划算。"]
 			id: "6B04000000000009"
 			optional: true
 			tasks: [
@@ -541,10 +514,7 @@
 		}
 		{
 			dependencies: ["654A8A0E9770844D"]
-			description: [
-				"`Mekanism 特化套`。青金石套更像功能和趣味型中期护甲，不是最硬的一条线。"
-				"如果你只是追纯防御，优先级通常不如锇套和后面的精炼套。"
-			]
+			description: ["全套只有 9 点护甲，但很容易附上好魔。想试试附魔台的运气，记得给台子也留几颗青金石。"]
 			id: "6B0400000000000A"
 			optional: true
 			tasks: [
@@ -599,10 +569,7 @@
 		}
 		{
 			dependencies: ["7A2E31B1E217A5FB"]
-			description: [
-				"`Mekanism 坦型套`。精炼黑曜石套就是整页里最典型的中后期抗压护甲。"
-				"前提是你先把 Mekanism 精炼链和黑曜石材料线跑通；做出来后非常适合近战、Boss 和高压遗迹。"
-			]
+			description: ["光胸甲就有 12 点护甲、5 点韧性。查配方时从精炼黑曜石锭往回看，锇压缩机和钻石粉都要用到。"]
 			id: "6B0400000000000B"
 			optional: true
 			tasks: [
@@ -657,10 +624,7 @@
 		}
 		{
 			dependencies: ["7A2E31B1E217A5FB"]
-			description: [
-				"`Mekanism 机动套`。精炼萤石套适合枪械、法术、远程和高走位玩家。"
-				"做法同样吃 Mekanism 精炼链，只是路线从黑曜石转到萤石。"
-			]
+			description: ["把萤石粉送进锇压缩机做成锭。全套有 20 点护甲，却没有韧性，挨重击时和钢套还是有区别的。"]
 			id: "6B0400000000000C"
 			optional: true
 			tasks: [
@@ -715,10 +679,7 @@
 		}
 		{
 			dependencies: ["4741AC78B1449E7B"]
-			description: [
-				"`冰火后期套`。火龙钢套是冰火路线最标准的高危狩猎回报。"
-				"你得先打龙、拿龙血、搭龙锻炉、烧龙钢锭；真正难的是整条前置，不是合成表。"
-			]
+			description: ["火龙鳞留给锻炉，火龙血留给龙钢。还要一条活着的火龙来点火，先去&6龙之遗骸&r看锻炉怎么搭。"]
 			id: "6B0400000000000D"
 			optional: true
 			tasks: [
@@ -773,10 +734,7 @@
 		}
 		{
 			dependencies: ["4741AC78B1449E7B"]
-			description: [
-				"`冰火后期套`。冰龙钢套和火龙钢套同级，只是依赖冰系龙血。"
-				"如果你更早稳定打冰龙，这一套会比火龙钢更自然。"
-			]
+			description: ["用冰龙吐息驱动龙霜锻炉，再拿产出的冰龙钢做甲。只有冰龙鳞的话，先穿龙鳞甲就好。"]
 			id: "6B0400000000000E"
 			optional: true
 			tasks: [
@@ -831,10 +789,7 @@
 		}
 		{
 			dependencies: ["4741AC78B1449E7B"]
-			description: [
-				"`冰火终盘套`。雷龙钢套对应更后段的雷龙路线，属于真正的高阶套装。"
-				"想做这一套，先确认你已经能稳定处理雷龙和雷龙血。"
-			]
+			description: ["电龙钢要用对应的锻炉和电龙。家里只有另外两种龙？做它们的龙钢甲也行，不必为这一页重建工坊。"]
 			id: "6B0400000000000F"
 			optional: true
 			tasks: [
@@ -889,10 +844,7 @@
 		}
 		{
 			dependencies: ["10409A9A134A3856"]
-			description: [
-				"`主线后期套`。监守者套跟着幽冥之地和 Otherside 推进，自然就会进入你的视野。"
-				"如果你偏主线而不是冰火支线，这通常是更顺手的一条高阶护甲路线。"
-			]
+			description: ["底甲要用&6下界合金甲&r。再备好监守者升级锻造模板和强化回响碎片，各要 4 份。升级前先复制模板，做齐四件是解锁末地的条件。"]
 			id: "6B04000000000010"
 			optional: true
 			tasks: [
@@ -947,10 +899,7 @@
 		}
 		{
 			dependencies: ["10409A9A134A3856"]
-			description: [
-				"`Cataclysm 终局套`。点燃套就是这包最明确的终局护甲候选之一。"
-				"你得先稳定拿到点燃锭，再把 Cataclysm 的高阶遗迹和 Boss 收益真正穿到身上。"
-			]
+			description: ["先去下界找焰魔。点燃锭来之不易，想兼顾飞行就先做胸甲，后面还有能装鞘翅的版本。"]
 			id: "6B04000000000012"
 			optional: true
 			tasks: [
@@ -980,19 +929,24 @@
 			y: 15.5d
 		}
 		{
-			description: ["如果你只想抄一条最稳的护甲升级路线，可以根据选择科技/魔法路线来选择： 铁 -> 锇/钻石 -> 精炼黑曜石/泰拉套 或 法师套/龙鳞套-> mekasuit 或 龙钢套"]
+			description: [
+				"&6第一次下矿&r：拿上盾，先穿铁胸甲。挖到锇就烧锭补齐其他部位，钻石甲则能一路升级到下界合金甲。"
+				""
+				"&6第一次远行&r：雪山换皮靴，下界穿一件金甲，潜水记得带气源。这些小东西往往比多一点护甲更救命。"
+				"这页是收藏册。照任务图标凑齐才能点亮整项，穿装备可不用等齐一套。"
+			]
 			id: "6B04000000000013"
 			optional: true
 			tasks: [{
 				id: "6B04000000000146"
-				title: "推荐抄作业路线"
+				title: "第一套甲怎么选？"
 				type: "checkmark"
 			}]
 			x: -5.0d
 			y: -3.0d
 		}
 		{
-			description: ["这套装备来自原版内容，适合前期过渡使用。穿上后提供基础防御，帮助新手在探索时减少伤害。做出来后可以作为基础护甲使用，直到获得更好的装备为止。"]
+			description: ["幼龟长大时会留下一枚鳞甲，攒够 5 枚就能做海龟壳。戴着它在岸上喘口气，再下水能多撑 10 秒。"]
 			id: "4505C578E8E79152"
 			optional: true
 			tasks: [{
@@ -1011,10 +965,7 @@
 			y: -1.0d
 		}
 		{
-			description: [
-				"挖掘矿石冶炼后制作"
-				"此版本模组未实装特殊效果&8&m随着耐久度降低防御会提高"
-			]
+			description: ["在天境挖紫晶石。背包里那堆主世界的紫水晶碎片长得也挺像，可惜用不上。"]
 			id: "2E1AF4FE29875397"
 			optional: true
 			tasks: [
@@ -1068,10 +1019,7 @@
 			y: 11.0d
 		}
 		{
-			description: [
-				"挖掘神炼重力晶矿合成"
-				"此版本模组未实装特殊效果&8&m装备全套套装后，潜行时跳跃最高可跳6米高，并完全免疫摔落伤害"
-			]
+			description: ["重力晶矿会往上飘。先在矿石上方盖个顶，再挖下来拿去神炼，省得追着矿满天跑。"]
 			id: "2C58F9AD1A977FD3"
 			optional: true
 			tasks: [
@@ -1125,10 +1073,7 @@
 			y: 10.5d
 		}
 		{
-			description: [
-				"白银地牢宝箱获得"
-				"此版本模组未实装特殊效果&8&m装备全套套装后会完全免疫摔落伤害，且可以短暂飞行3s"
-			]
+			description: ["在天境白银地牢里找。别光顾着挑战女武神，路上碰见宝箱也值得打开看看。"]
 			id: "037FF680435A3A63"
 			optional: true
 			tasks: [
@@ -1182,10 +1127,7 @@
 			y: 11.5d
 		}
 		{
-			description: [
-				"青铜地牢宝箱获得"
-				"此版本模组未实装特殊效果&8&m装备全套套装后会游的很快"
-			]
+			description: ["去天境青铜地牢寻宝。暂时只捡到一两件就先留着，下水探沉船还是带上水肺更保险。"]
 			id: "28DDB1950D0D1396"
 			optional: true
 			tasks: [
@@ -1239,11 +1181,7 @@
 			y: 10.5d
 		}
 		{
-			description: [
-				"黄金地牢宝箱获得"
-				"此版本模组未实装特殊效果&8&m&8&m装备全套套装后会完全抗火，并在岩浆里游的很快。&r"
-				"穿着这套装备&6不能接触任何水，包括雨水&r，否则会变成黑曜石套"
-			]
+			description: ["在天境黄金地牢里找。&c想保留凤凰甲，记得避水，雨天也先换下来。&r"]
 			id: "7115A455741B3F1E"
 			optional: true
 			tasks: [
@@ -1297,10 +1235,7 @@
 			y: 11.5d
 		}
 		{
-			description: [
-				"通过凤凰套装跳进水里10s获得"
-				"只是下界合金级的面板，没有特殊效果"
-			]
+			description: ["这套甲不用拿黑曜石摆配方。穿着凤凰甲泡进水里，等它转化。舍不得原来那套，就等有了第二件再试。"]
 			id: "721F4B9687621385"
 			optional: true
 			tasks: [
@@ -1354,10 +1289,7 @@
 			y: 11.0d
 		}
 		{
-			description: [
-				"通过青铜地牢宝箱获得"
-				"完全免疫摔落伤害"
-			]
+			description: ["天境青铜地牢的防摔宝贝。能防落地摔伤，救不了掉进虚空的你。"]
 			id: "2D753132C23393B5"
 			optional: true
 			tasks: [{
@@ -1376,7 +1308,7 @@
 			y: 11.0d
 		}
 		{
-			description: ["Ars 学者下装是 Ars Nouveau 魔法体系的装备部件。穿戴后可以提升法术能力和魔力相关属性。适合法师路线玩家在施法时获得额外加成。"]
+			description: ["这里收的是学者护腿和靴子。打开新生魔艺的指南，看看能往这两件衣服上织哪些魔线。"]
 			id: "096EEC76BBD10E9D"
 			optional: true
 			tasks: [
@@ -1408,7 +1340,7 @@
 			y: -3.0d
 		}
 		{
-			description: [""]
+			description: ["边挥剑边施法，可以先试战法师的护腿和靴子。比较一下护甲和法力两栏，再决定要不要换掉铁甲。"]
 			id: "0AEC82C80A17C3A2"
 			optional: true
 			tasks: [
@@ -1440,7 +1372,7 @@
 			y: -3.0d
 		}
 		{
-			description: ["Ars 术士下装是 Ars Nouveau 的术士装备，提供高魔力相关属性。穿戴后可以增强施法能力和魔力回复。"]
+			description: ["法术经常差一点魔力才放得出来？试试术士下装。这项只要护腿和靴子。"]
 			id: "32F3723E2864D82C"
 			optional: true
 			tasks: [
@@ -1472,7 +1404,7 @@
 			y: -3.0d
 		}
 		{
-			description: [""]
+			description: ["法织套用魔力布缝制。想让魔力石板用得久一点，可以在植物魔法辞典里比较它和魔钢套的魔力减免。"]
 			id: "7E7F94C497423643"
 			optional: true
 			tasks: [
@@ -1526,7 +1458,7 @@
 			y: 5.0d
 		}
 		{
-			description: ["Botania 魔钢套是 Botania 的中期装备，使用魔力钢材料制作。穿戴后提供较高防御力和魔力抗性。做出来后适合在中期探索和战斗时使用，比基础装备更强。"]
+			description: ["往装有魔力的池子里扔铁锭，就能做魔力钢。带上一块有魔力的石板，护甲磨损时能用魔力修补。"]
 			id: "32DEDDF961569D4E"
 			optional: true
 			tasks: [
@@ -1575,12 +1507,12 @@
 					type: "item"
 				}
 			]
-			title: "魔钢套"
+			title: "魔力钢套"
 			x: 6.5d
 			y: 4.5d
 		}
 		{
-			description: ["Botania 源质套使用源质材料制作，是 Botania 的高级装备。穿戴后提供强大的防御和魔力加成。做出来后适合在高级内容和首领挑战中使用。"]
+			description: ["精灵门开了再来。把魔力钢交给精灵换回源质钢，先换一小批看看够做哪件。"]
 			id: "2D1E3F01F5B95589"
 			optional: true
 			tasks: [
@@ -1634,7 +1566,7 @@
 			y: 4.5d
 		}
 		{
-			description: ["Botania 泰拉套是 Botania 的终极装备，使用泰拉钢材料制作。穿戴后提供最高级别的防御和魔力属性加成。做出来后适合终局挑战和高压战斗场景。"]
+			description: ["一块泰拉钢就要花去半池魔力。要是魔力池攒了大半天还没满，先多养几朵产魔花。"]
 			id: "545EBCE4C0FA35BB"
 			optional: true
 			tasks: [
@@ -1688,7 +1620,7 @@
 			y: 5.0d
 		}
 		{
-			description: ["Create 纸板套是 Create 工业模组的入门装备，使用纸板材料制作。穿戴后提供基础防御，适合工业路线玩家早期使用。做出来后可以作为工业探索时的临时护甲。来源是 Create 模组的基础装备。"]
+			description: ["全套纸板甲穿好，潜行不动试试看。要是朋友问你去哪儿了，就当自己是个箱子。"]
 			id: "5D97EF7FB7F63C66"
 			optional: true
 			tasks: [
@@ -1742,7 +1674,7 @@
 			y: 7.0d
 		}
 		{
-			description: ["可用于潜水，需要消耗气罐"]
+			description: ["戴潜水头盔还得背上充过气的铜背罐。靴子能帮你沉到水底，想游回水面时记得脱掉。"]
 			id: "0727CBCB4CC24F46"
 			optional: true
 			tasks: [
@@ -1774,7 +1706,7 @@
 			y: 7.0d
 		}
 		{
-			description: ["可用于潜水，防御力更高，需要消耗气罐"]
+			description: ["铜潜水装的升级版。头盔和靴子都不能自己产气，出海前把背罐接上转动的轴充满。"]
 			id: "03137268F59B7BEC"
 			optional: true
 			tasks: [
@@ -1806,7 +1738,7 @@
 			y: 7.0d
 		}
 		{
-			description: ["幽匿共鸣套是深暗之域（Otherside）的装备，与幽匿生态相关。穿戴后提供深暗环境适应性和特殊抗性。做出来后适合在幽匿维度探索和战斗时使用。来源是深暗之域的生态装备。"]
+			description: ["到了幽冥异界，先查共鸣材料的做法。这是当地的一套护甲，和主世界古城里捡到的回响碎片别弄混了。"]
 			id: "3A863E67C0A13C55"
 			optional: true
 			tasks: [
@@ -1860,7 +1792,7 @@
 			y: 21.0d
 		}
 		{
-			description: ["Iron's 巫师套是 Iron's Spellbooks 魔法体系的装备。穿戴后提供法术能力加成和防御，适合法师路线玩家。做出来后可以增强施法效果和生存能力。来源是 Iron's Spellbooks 的巫师装备线。"]
+			description: ["一本书里什么法术都放？巫师套加通用法术强度和法力上限，换学派也不用整套重做。"]
 			id: "25A11CAC87936894"
 			optional: true
 			tasks: [
@@ -1914,7 +1846,7 @@
 			y: 23.0d
 		}
 		{
-			description: ["Iron's 下界合金法师套是 Iron's Spellbooks 的高级装备，使用下界合金制作。穿戴后提供强大的法术加成和高防御力。做出来后适合在高压战斗和高级内容中使用。"]
+			description: ["下界合金战法甲也能加通用法术强度。先在锻造台的配方页查好要用哪件底甲，别急着把锭都花在原版盔甲上。"]
 			id: "036F9DDBBE0C11CC"
 			optional: true
 			tasks: [
@@ -1963,12 +1895,12 @@
 					type: "item"
 				}
 			]
-			title: "下界合金法师套"
+			title: "下界合金战法套"
 			x: 14.5d
 			y: 22.5d
 		}
 		{
-			description: ["Iron's 祭司套是 Iron's Spellbooks 的治疗和辅助向装备。穿戴后提供治疗加成和防御，适合辅助和团队玩法。做出来后可以增强回复能力和团队生存能力。来源是 Iron's Spellbooks 的祭司装备线。"]
+			description: ["常用治疗或治愈之环，就看神圣法术强度。穿上牧师装备，记得让队友站进光圈里。"]
 			id: "35664387DA328099"
 			optional: true
 			tasks: [
@@ -2017,12 +1949,12 @@
 					type: "item"
 				}
 			]
-			title: "祭司套"
+			title: "牧师套"
 			x: 20.0d
 			y: 22.5d
 		}
 		{
-			description: ["Iron's 火术士套是 Iron's Spellbooks 的火系法术装备。穿戴后提供火焰抗性和火系法术加成。做出来后适合在火焰环境和火系战斗中使用。来源是 Iron's Spellbooks 的元素装备线。"]
+			description: ["从火焰箭到火球术都能吃到炽焰加成。想顺便攒干热，去沙漠神殿找找热浪肺叶。"]
 			id: "519547D5A36EB1AD"
 			optional: true
 			tasks: [
@@ -2071,12 +2003,12 @@
 					type: "item"
 				}
 			]
-			title: "火术士套"
+			title: "炽焰术士套"
 			x: 19.0d
 			y: 23.5d
 		}
 		{
-			description: ["Iron's 冰术士套是 Iron's Spellbooks 的冰系法术装备。穿戴后提供冰冻抗性和冰系法术加成。做出来后适合在寒冷环境和冰系战斗中使用。来源是 Iron's Spellbooks 的冰术士装备线。"]
+			description: ["爱用冰霜尖刺？这套加冰霜法术强度。把怪引到狭道里，等它们排好队再出手。"]
 			id: "1A86A4185456138D"
 			optional: true
 			tasks: [
@@ -2125,12 +2057,12 @@
 					type: "item"
 				}
 			]
-			title: "冰术士套"
+			title: "冰霜术士套"
 			x: 16.5d
 			y: 22.5d
 		}
 		{
-			description: ["Iron's 雷术士套是 Iron's Spellbooks 的雷系法术装备。穿戴后提供雷电抗性和雷系法术加成。做出来后适合在雷电环境和高速战斗中使用。来源是 Iron's Spellbooks 的雷术士装备线。"]
+			description: ["给落雷这类雷霆法术加威力。试法术时离自家木屋和牲口远一点。"]
 			id: "6F27408644593F3E"
 			optional: true
 			tasks: [
@@ -2179,12 +2111,12 @@
 					type: "item"
 				}
 			]
-			title: "雷术士套"
+			title: "雷霆术士套"
 			x: 14.5d
 			y: 23.5d
 		}
 		{
-			description: ["Iron's 影行者套是 Iron's Spellbooks 的 stealth 和移动向装备。穿戴后提供隐身和移动速度加成。做出来后适合在探索和潜行任务中使用。来源是 Iron's Spellbooks 的影行者装备线。"]
+			description: ["名字听着像是给刺客穿的，其实加的是&5末影法术强度&r。先看看卷轴上的学派图标。"]
 			id: "27C83EFC01050023"
 			optional: true
 			tasks: [
@@ -2233,12 +2165,12 @@
 					type: "item"
 				}
 			]
-			title: "影行者套"
+			title: "暗影行者套"
 			x: 15.5d
 			y: 22.5d
 		}
 		{
-			description: ["Iron's 邪教徒套是 Iron's Spellbooks 的黑暗系装备。穿戴后提供暗影抗性和黑暗法术加成。做出来后适合在黑暗环境和特殊战斗中使用。来源是 Iron's Spellbooks 的邪教装备线。"]
+			description: ["用猩红斩击边打边回血，可以穿这套提升猩红法术强度。把怪引到身前，争取一刀多中几个。"]
 			id: "77AC2D02FD3FFD3E"
 			optional: true
 			tasks: [
@@ -2287,12 +2219,12 @@
 					type: "item"
 				}
 			]
-			title: "邪教徒套"
+			title: "猩红教徒套"
 			x: 15.5d
 			y: 23.5d
 		}
 		{
-			description: ["Iron's 疫病套是 Iron's Spellbooks 的疫病相关装备。穿戴后提供疫病抗性和相关加成。做出来后适合在疫病环境和特殊挑战中使用。来源是 Iron's Spellbooks 的疫病装备线。"]
+			description: ["毒液飞溅留下的毒云很适合守路口。它属于自然学派，正好能用上这套的加成。"]
 			id: "26D02DB0969B72EC"
 			optional: true
 			tasks: [
@@ -2341,12 +2273,12 @@
 					type: "item"
 				}
 			]
-			title: "疫病套"
+			title: "瘟疫术士套"
 			x: 16.5d
 			y: 23.5d
 		}
 		{
-			description: ["Iron's 大法师套是 Iron's Spellbooks 的终极装备。穿戴后提供最高级别的法术加成和防御力。做出来后适合终局挑战和高压战斗场景。来源是 Iron's Spellbooks 的大法师装备线。"]
+			description: ["喜欢叫恼鬼帮忙？抄好召唤恼鬼，再试试这套加唤魔法术强度的衣服。"]
 			id: "32DB7D3031992F5E"
 			optional: true
 			tasks: [
@@ -2395,12 +2327,12 @@
 					type: "item"
 				}
 			]
-			title: "唤魔者套"
+			title: "高位唤魔者套"
 			x: 19.0d
 			y: 22.5d
 		}
 		{
-			description: ["Iron's 流浪法师套是 Iron's Spellbooks 的旅行向装备。穿戴后提供移动和探索加成。做出来后适合在远征和长途探索时使用。来源是 Iron's Spellbooks 的流浪装备线。"]
+			description: ["每件都能增加一点法力上限。捡到散件就能换上，留着铁胸甲也不耽误你施法。"]
 			id: "7E071160B298FE71"
 			optional: true
 			tasks: [
@@ -2454,7 +2386,7 @@
 			y: 22.5d
 		}
 		{
-			description: ["Iron's 南瓜套是 Iron's Spellbooks 的特殊装备，与南瓜相关内容有关。穿戴后提供特殊加成和防御。做出来后适合在特殊活动和挑战中使用。来源是 Iron's Spellbooks 的特殊装备线。"]
+			description: ["这顶帽子和田里摘的南瓜不是一回事。搜“惊悚南瓜”找齐四件，每件都能加法力上限。"]
 			id: "2946B491A8C0217C"
 			optional: true
 			tasks: [
@@ -2503,12 +2435,12 @@
 					type: "item"
 				}
 			]
-			title: "南瓜套"
+			title: "惊悚南瓜套"
 			x: 11.5d
 			y: 23.0d
 		}
 		{
-			description: ["Iron's 圣骑士胸甲是 Iron's Spellbooks 的圣骑士装备部件。穿戴后提供高防御和治疗加成。做出来后适合辅助和坦克角色在团队中使用。来源是 Iron's Spellbooks 的圣骑士装备线。"]
+			description: ["一件胸甲同时加法力和法术强度。头、腿、脚三处可以继续穿自己常用学派的装备。"]
 			id: "291316E6DB1C459E"
 			optional: true
 			tasks: [{
@@ -2522,12 +2454,12 @@
 				}
 				type: "item"
 			}]
-			title: "圣骑士胸甲"
+			title: "光明使者胸甲"
 			x: 18.0d
 			y: 22.5d
 		}
 		{
-			description: ["Iron's 炼狱术士胸甲是 Iron's Spellbooks 的火焰术士装备。穿戴后提供火焰抗性和高防御。做出来后适合在炼狱环境和火焰战斗中使用。来源是 Iron's Spellbooks 的炼狱装备线。"]
+			description: ["用炽焰法术接连打同一个目标。炽焰献祭叠到 3 层后，再命中一次就能引爆，还会波及周围的敌人。"]
 			id: "144DA3A679C25EDD"
 			optional: true
 			tasks: [{
@@ -2541,12 +2473,12 @@
 				}
 				type: "item"
 			}]
-			title: "炼狱术士胸甲"
+			title: "炼狱巫师胸甲"
 			x: 18.0d
 			y: 23.5d
 		}
 		{
-			description: ["Iron's 速度靴是 Iron's Spellbooks 的移动装备。穿戴后提供移动速度加成和基础防御。做出来后适合在快速移动和探索时使用。来源是 Iron's Spellbooks 的速度装备线。"]
+			description: ["一边吟唱一边躲箭时最能看出区别。除了平时跑得快，这双靴子还能提高施法时的移动速度。"]
 			id: "5A76468745BF43B5"
 			optional: true
 			tasks: [{
@@ -2560,12 +2492,12 @@
 				}
 				type: "item"
 			}]
-			title: "速度靴"
+			title: "迅捷之靴"
 			x: 20.0d
 			y: 23.5d
 		}
 		{
-			description: ["Iron's 破旧头盔是 Iron's Spellbooks 的入门装备。穿戴后提供基础防御和简单加成。做出来后适合新手玩家在早期阶段使用。来源是 Iron's Spellbooks 的入门装备线。"]
+			description: ["“黯淡”可不是说它坏了。皇冠能增加法力上限，还能加快法力恢复，长时间在外面施法尤其好用。"]
 			id: "6EBD0810B20F95C8"
 			optional: true
 			tasks: [{
@@ -2579,12 +2511,12 @@
 				}
 				type: "item"
 			}]
-			title: "破旧头盔"
+			title: "黯淡皇冠"
 			x: 6.0d
 			y: 23.5d
 		}
 		{
-			description: ["Mekanism 防化靴是 Mekanism 工业模组的防护装备。穿戴后提供毒气和化学环境抗性。做出来后适合在工业区域和危险环境中活动时使用。来源是 Mekanism 的防护装备线。"]
+			description: ["这项只收一双靴子。去处理辐射前可别照着只穿一双，把其余三件防化服也穿齐。"]
 			id: "5FB70E6B86F1093B"
 			optional: true
 			tasks: [{
@@ -2597,7 +2529,7 @@
 			y: 3.0d
 		}
 		{
-			description: ["MekaSuit 头盔是 Mekanism 的高级装备部件。穿戴后提供高防御和工业环境适应性。做出来后适合在工业探索和高压区域中使用。来源是 Mekanism 的 MekaSuit 装备线。"]
+			description: ["先给头盔充电，再去模块改装站挑模块。这一格只检查头盔，不必等整身机甲都做好。"]
 			id: "27B410079C8C61D2"
 			optional: true
 			tasks: [{
@@ -2610,7 +2542,7 @@
 			y: 3.0d
 		}
 		{
-			description: ["蜈蚣护腿是深暗之域（Otherside）的装备，与蜈蚣生态相关。穿戴后提供深暗环境抗性和移动能力。做出来后适合在深暗维度探索和战斗时使用。来源是深暗之域的生态装备。"]
+			description: ["去主世界的洞穴找大蜈蚣，留好它的腿。想知道还缺哪些材料，在 EMI 里指着护腿按 R。"]
 			id: "4A2D0E4A8C1F2302"
 			optional: true
 			tasks: [{
@@ -2629,7 +2561,7 @@
 			y: 19.5d
 		}
 		{
-			description: ["鳄鱼胸甲是 Aquamirae 海洋模组的装备，与鳄鱼生态相关。穿戴后提供水下适应性和防御。做出来后适合在海洋和深海探索时使用。来源是 Aquamirae 的生态装备线。"]
+			description: ["去沼泽河岸找鳄鱼，留好鳄鱼皮。别在水里跟它比谁游得快。"]
 			id: "4A2D0E4A8C1F2304"
 			optional: true
 			tasks: [{
@@ -2648,7 +2580,7 @@
 			y: 19.0d
 		}
 		{
-			description: ["鸸鹋护腿是 Alex's Mobs 的装备，与鸸鹋生物相关。穿戴后提供移动速度和基础防御。做出来后适合在探索和快速移动时使用。来源是 Alex's Mobs 的生态装备。"]
+			description: ["留意干燥草原上的鸸鹋。把羽毛和袋鼠皮做成护腿后，找只落单的骷髅试试它对付飞箭的本事。"]
 			id: "4A2D0E4A8C1F2306"
 			optional: true
 			tasks: [{
@@ -2667,7 +2599,7 @@
 			y: 19.5d
 		}
 		{
-			description: ["飞鱼靴是 Alex's Mobs 的装备，与飞鱼相关。穿戴后提供水上移动能力和基础防御。做出来后适合在水域区域探索时使用。来源是 Alex's Mobs 的生态装备。"]
+			description: ["出海留意跃出水面的飞鱼。换上靴子，从水里跃出来试着滑行，平地上可飞不起来。"]
 			id: "4A2D0E4A8C1F2308"
 			optional: true
 			tasks: [{
@@ -2686,7 +2618,7 @@
 			y: 19.5d
 		}
 		{
-			description: ["寒踪者头盔是 Alex's Mobs 的装备，与寒踪者生物相关。穿戴后提供寒冷抗性和防御。做出来后适合在寒冷环境和探索时使用。来源是 Alex's Mobs 的生态装备。"]
+			description: ["去寒冷的山地找寒踪者，带回它的角，再备些浮冰。进山前顺手换上皮靴，别还没找到它就陷进细雪。"]
 			id: "4A2D0E4A8C1F230A"
 			optional: true
 			tasks: [{
@@ -2705,7 +2637,7 @@
 			y: 18.5d
 		}
 		{
-			description: ["走鹃靴是 Alex's Mobs 的装备，与走鹃生物相关。穿戴后提供移动速度和基础防御。做出来后适合在快速探索时使用。来源是 Alex's Mobs 的生态装备。"]
+			description: ["在沙漠里看到跑得飞快的小鸟，跟一段路看看有没有掉下的羽毛。再备好皮革靴子和錾制砂岩，自己也能跑得更快。"]
 			id: "4A2D0E4A8C1F230C"
 			optional: true
 			tasks: [{
@@ -2724,7 +2656,7 @@
 			y: 19.5d
 		}
 		{
-			description: ["岩石胸甲是 Alex's Mobs 的装备，与岩石生物相关。穿戴后提供高防御力和抗压能力。做出来后适合在危险区域和战斗时使用。来源是 Alex's Mobs 的生态装备。"]
+			description: ["找会蜷成一团滚过来的岩石滚滚，留好它的甲壳。看见它加速，先往旁边让让。"]
 			id: "4A2D0E4A8C1F230E"
 			optional: true
 			tasks: [{
@@ -2743,7 +2675,7 @@
 			y: 18.5d
 		}
 		{
-			description: ["寒海可怖套是 Aquamirae 的高级装备，与深海可怖生物相关。穿戴后提供高防御和深海适应性。做出来后适合在深海危险区域活动时使用。来源是 Aquamirae 的高级装备线。"]
+			description: ["去寒海探险时，把可怖系列的散件留起来。这格要头盔、胸甲、护腿和靴子，可怖之剑另算。"]
 			id: "4A2D0E4A8C1F2312"
 			optional: true
 			tasks: [
@@ -2797,7 +2729,7 @@
 			y: 17.0d
 		}
 		{
-			description: ["深渊散件是 Aquamirae 的深渊装备，与深渊生物相关。穿戴后提供深海适应性和特殊抗性。做出来后适合在深渊区域探索时使用。来源是 Aquamirae 的深渊装备线。"]
+			description: ["这一格只收深渊护腿和靴子。空出来的头部和胸部可以留给潜水头盔和背罐。"]
 			id: "4A2D0E4A8C1F2317"
 			optional: true
 			tasks: [
@@ -2829,7 +2761,7 @@
 			y: 17.0d
 		}
 		{
-			description: ["三栓散件是 Aquamirae 的装备，与三栓生物相关。穿戴后提供特殊防御和海洋适应性。做出来后适合在特定海洋区域活动时使用。来源是 Aquamirae 的生态装备。"]
+			description: ["别被大头盔抢走了注意力，三栓潜水服还配有上衣、裤子和靴子。搜“三栓”对照背包查缺件。"]
 			id: "4A2D0E4A8C1F231A"
 			optional: true
 			tasks: [
@@ -2878,12 +2810,12 @@
 					type: "item"
 				}
 			]
-			title: "三栓散件"
+			title: "三栓潜水套"
 			x: -1.0d
 			y: 17.0d
 		}
 		{
-			description: ["灾厄诅咒钢套是 Cataclysm 模组的装备，与诅咒相关内容有关。穿戴后提供高防御力和特殊抗性。做出来后适合在灾厄区域挑战和战斗中使用。来源是 Cataclysm 的诅咒装备线。"]
+			description: ["诅咒钢和黑钢是两种材料。先在配方里追到诅咒钢锭，再决定要带什么去挑战灾变的亡灵首领。"]
 			id: "4A2D0E4A8C1F231E"
 			optional: true
 			tasks: [
@@ -2913,7 +2845,7 @@
 			y: 15.0d
 		}
 		{
-			description: ["骨爬虫护具是 Cataclysm 的装备，与骨爬虫生物相关。穿戴后提供基础防御和特殊加成。做出来后适合在灾厄区域活动时使用。来源是 Cataclysm 的生态装备。"]
+			description: ["看见沙漠里钻出骨爬虫，留意它掉的材料。这套只有头盔和胸甲，别再找同名的裤子了。"]
 			id: "4A2D0E4A8C1F2323"
 			optional: true
 			tasks: [
@@ -2945,7 +2877,7 @@
 			y: 14.5d
 		}
 		{
-			description: ["灾厄坚固靴是 Cataclysm 的装备，与灾厄内容相关。穿戴后提供移动能力和防御。做出来后适合在灾厄区域快速移动和探索时使用。来源是 Cataclysm 的装备线。"]
+			description: ["这双靴子单独收录。想配齐上半身，可以和旁边的骨爬虫头盔、胸甲一起穿。"]
 			id: "4A2D0E4A8C1F2326"
 			optional: true
 			tasks: [{
@@ -2958,7 +2890,7 @@
 			y: 15.0d
 		}
 		{
-			description: ["点燃鞘翅胸甲是特殊装备，与鞘翅相关内容有关。穿戴后提供飞行能力加成和防御。做出来后适合在飞行和高空探索时使用。来源是特殊装备系统。"]
+			description: ["把鞘翅和点燃胸甲合到一起，起飞时就不必脱甲了。先让普通胸甲那一项亮起来，再拿去升级。"]
 			id: "4A2D0E4A8C1F2328"
 			optional: true
 			tasks: [{
@@ -2971,7 +2903,7 @@
 			y: 15.5d
 		}
 		{
-			description: [""]
+			description: ["这是额外植物学的玩家护甲。搜“哥布林杀手”看四件配方，备料前先查需不需要旧装备做底子。"]
 			id: "4A2D0E4A8C1F232A"
 			optional: true
 			tasks: [
@@ -3025,7 +2957,7 @@
 			y: 5.5d
 		}
 		{
-			description: [""]
+			description: ["要找的是额外植物学的影武者，和铁魔法里加末影法术强度的暗影行者不是一套。"]
 			id: "4A2D0E4A8C1F232F"
 			optional: true
 			tasks: [
@@ -3079,7 +3011,7 @@
 			y: 5.5d
 		}
 		{
-			description: ["战斗女仆靴是特殊装备，与女仆内容相关。穿戴后提供战斗加成和移动能力。做出来后适合在战斗场景中使用。来源是特殊装备系统。"]
+			description: ["这身女仆装是给你穿的。头饰、上衣、下装和靴子都算在内，不用先找女仆签契约。"]
 			id: "4A2D0E4A8C1F2334"
 			optional: true
 			tasks: [
@@ -3133,7 +3065,7 @@
 			y: 5.0d
 		}
 		{
-			description: ["星偶像靴是特殊装备，与星偶像内容相关。穿戴后提供特殊加成和移动能力。做出来后适合在探索和特殊活动中使用。来源是特殊装备系统。"]
+			description: ["舞台上少一双靴子可不行，光有靴子也不行。这里收的是额外植物学的整套星偶像服饰。"]
 			id: "4A2D0E4A8C1F2336"
 			optional: true
 			tasks: [
@@ -3182,12 +3114,12 @@
 					type: "item"
 				}
 			]
-			title: "星偶像靴"
+			title: "星偶像套"
 			x: 16.5d
 			y: 5.0d
 		}
 		{
-			description: ["冰火铜金属套是 Ice and Fire 模组的装备，使用铜金属材料制作。穿戴后提供中等防御和金属抗性。做出来后适合在工业和龙挑战混合场景中使用。来源是 Ice and Fire 的铜金属装备线。"]
+			description: ["地下铜矿多，先烧几锭就能拿来做甲。配方要的是金属铜，别和铜色龙鳞甲弄混了。"]
 			id: "4A2D0E4A8C1F236A"
 			optional: true
 			tasks: [
@@ -3241,7 +3173,7 @@
 			y: 13.0d
 		}
 		{
-			description: ["冰火银金属套是 Ice and Fire 模组的装备，使用银金属材料制作。穿戴后提供高防御和银质抗性。做出来后适合在高级挑战中使用。来源是 Ice and Fire 的银金属装备线。"]
+			description: ["挖到银矿可以留几块做护甲。银色龙鳞做的是另一套，查配方时认准银锭。"]
 			id: "4A2D0E4A8C1F236F"
 			optional: true
 			tasks: [
@@ -3295,7 +3227,7 @@
 			y: 13.0d
 		}
 		{
-			description: ["冰火羊毛套是 Ice and Fire 模组的特殊装备，使用羊毛材料制作。穿戴后提供基础防御和温暖加成。做出来后适合在寒冷环境中活动时使用。来源是 Ice and Fire 的羊毛装备线。"]
+			description: ["把自己打扮得像只羊，去见独眼巨人时也许能蒙混过关。别拿这身去硬接它的大棒。"]
 			id: "4A2D0E4A8C1F237E"
 			optional: true
 			tasks: [
@@ -3349,7 +3281,7 @@
 			y: 13.0d
 		}
 		{
-			description: ["各颜色的护甲只是颜色不同，功能上没有区别。"]
+			description: ["沙地下翻腾的土浪可不是好兆头。击败死亡蠕虫后按颜色收好甲壳，穿一色就够，点亮收藏要三色共 12 件。"]
 			id: "4A2D0E4A8C1F238D"
 			optional: true
 			tasks: [
@@ -3491,10 +3423,7 @@
 			y: 13.5d
 		}
 		{
-			description: [
-				"击杀食人妖制作，不建议做，很难刷齐。"
-				"各颜色的护甲只是颜色不同，功能上没有区别。"
-			]
+			description: ["找食人妖要往地下走。森林、山地和冰霜三种皮革各做一套才算集齐，平时穿不用挑颜色。"]
 			id: "4A2D0E4A8C1F239C"
 			optional: true
 			tasks: [
@@ -3636,7 +3565,7 @@
 			y: 12.5d
 		}
 		{
-			description: ["暮色极地套是 Twilight Forest 的装备，与极地内容相关。穿戴后提供寒冷抗性和高防御。做出来后适合在暮色森林的极地区域活动时使用。来源是 Twilight Forest 的极地装备线。"]
+			description: ["去暮色雪原找雪怪，留好毛皮。做普通极地套用的皮毛和首领掉的材料不同。"]
 			id: "4A2D0E4A8C1F23CE"
 			optional: true
 			tasks: [
@@ -3690,7 +3619,7 @@
 			y: 9.5d
 		}
 		{
-			description: ["暮色炽铁套是 Twilight Forest 的装备，与炽铁内容相关。穿戴后提供火焰抗性和高防御。做出来后适合在暮色森林的火焰区域活动时使用。来源是 Twilight Forest 的炽铁装备线。"]
+			description: ["九头蛇的炽热之血、暮色恶魂的炽热之泪都值得带回来。配上铁锭做成炽铁，再挑一件护甲开工。"]
 			id: "4A2D0E4A8C1F23D3"
 			optional: true
 			tasks: [
@@ -3744,7 +3673,7 @@
 			y: 9.5d
 		}
 		{
-			description: ["暮色铁木套是 Twilight Forest 的装备，使用铁木材料制作。穿戴后提供中等防御和自然抗性。做出来后适合在暮色森林早期探索时使用。来源是 Twilight Forest 的铁木装备线。"]
+			description: ["暮色地下的活根别当木头烧了。把它和铁锭、金粒合成铁树原矿，烧成铁木锭就能做甲。"]
 			id: "4A2D0E4A8C1F23D8"
 			optional: true
 			tasks: [
@@ -3798,7 +3727,7 @@
 			y: 8.5d
 		}
 		{
-			description: ["暮色骑士金属套是 Twilight Forest 的高级装备，使用骑士金属制作。穿戴后提供高防御和战斗加成。做出来后适合在暮色森林的高级挑战中使用。来源是 Twilight Forest 的骑士装备线。"]
+			description: ["在哥布林骑士要塞里收集盔甲碎片，攒够再做骑士金属。想做盾牌的话也给它留一份。"]
 			id: "4A2D0E4A8C1F23DD"
 			optional: true
 			tasks: [
@@ -3852,7 +3781,7 @@
 			y: 8.5d
 		}
 		{
-			description: ["暮色娜迦散件是 Twilight Forest 的装备，与娜迦相关内容有关。穿戴后提供特殊防御和水下适应性。做出来后适合在暮色森林的水域区域活动时使用。来源是 Twilight Forest 的娜迦装备线。"]
+			description: ["娜迦鳞片只做得出胸甲和护腿，正好 15 片。一次不够就再找一座庭院。"]
 			id: "4A2D0E4A8C1F23E2"
 			optional: true
 			tasks: [
@@ -3884,7 +3813,7 @@
 			y: 9.0d
 		}
 		{
-			description: ["暮色幻灵散件是 Twilight Forest 的装备，与幻灵相关内容有关。穿戴后提供特殊防御和幻灵抗性。做出来后适合在暮色森林的幻灵区域活动时使用。来源是 Twilight Forest 的幻灵装备线。"]
+			description: ["打完幻影骑士再开宝箱。这项只收头盔和胸甲，正好能和手里的娜迦护腿搭着穿。"]
 			id: "4A2D0E4A8C1F23E5"
 			optional: true
 			tasks: [
@@ -3916,7 +3845,7 @@
 			y: 9.5d
 		}
 		{
-			description: ["暮色钢叶套是 Twilight Forest 的装备，使用钢叶材料制作。穿戴后提供高防御和自然抗性。做出来后适合在暮色森林的中后期探索时使用。来源是 Twilight Forest 的钢叶装备线。"]
+			description: ["在暮色地下迷宫里多翻翻宝箱。钢叶既能做甲也能做剑，攒够一件就先拿出来试试。"]
 			id: "4A2D0E4A8C1F23E8"
 			optional: true
 			tasks: [
@@ -3970,7 +3899,7 @@
 			y: 9.0d
 		}
 		{
-			description: ["暮色雪怪套是 Twilight Forest 的装备，与雪怪相关内容有关。穿戴后提供寒冷抗性和高防御。做出来后适合在暮色森林的寒冷区域和雪怪挑战中使用。来源是 Twilight Forest 的雪怪装备线。"]
+			description: ["去雪怪巢穴找首领，普通雪怪掉的毛皮做不了这套。出发前先确认暮色雪原的暴风雪已经消退。"]
 			id: "4A2D0E4A8C1F23ED"
 			optional: true
 			tasks: [
@@ -4024,10 +3953,7 @@
 			y: 9.5d
 		}
 		{
-			description: [
-				"数值优秀，还能减免龙息伤害，是优秀的中期护甲，在对抗龙时耐久显的很低，注意及时修复。"
-				"各颜色的护甲只是颜色不同，功能上没有区别。"
-			]
+			description: ["拿到龙鳞就能做甲，打下一条龙时记得看耐久。颜色主要看喜好，这页却要收齐图里 44 件才会亮，别把它当成出门的门槛。"]
 			id: "4A2D0E4A8C1F2338"
 			optional: true
 			tasks: [
@@ -4521,7 +4447,7 @@
 			y: 13.0d
 		}
 		{
-			description: ["海蟒套是冰火传说整套潮汐护甲的图鉴任务，包含蓝、绿、青铜、深蓝、紫、红、青七色各一整套。潮汐套来自海洋生态与对应掉落物，防御属于中期，颜色只影响外观；收集不必优先，把它当作海洋线的长期战利品图鉴即可。"]
+			description: ["猎海蟒时把鳞片按颜色分箱。自己穿一套就能下海，想点亮这格则要蓝、绿、青铜、深蓝、紫、红、青七色共 28 件。"]
 			id: "4A2D0E4A8C1F23AB"
 			optional: true
 			tasks: [
